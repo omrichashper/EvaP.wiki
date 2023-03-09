@@ -23,7 +23,7 @@ _Please be sure not to skip any of the following steps._
 
 1. From your terminal in the home directory, run the command: `vagrant plugin install vagrant-docker-compose`
 2. Enter the directory with your project and run the following command, to make sure it downloaded successfully: `vagrant plugin list`
-3. Install the Docker Desktop App from the following link: [Docker Desktop App Installation for Macs](https://docs.docker.com/desktop/install/mac-install/)
+3. Install the Docker Desktop App with Apple Silicon from the following link: [Docker Desktop App Installation for Macs](https://docs.docker.com/desktop/install/mac-install/)
 4. Now enter the following command to create the Docker container: `vagrant up --provider docker`
 5. Once that is complete, open your Docker app and confirm that a container was created with EVaP in the name. Next, run the command: `vagrant provision`
 6. Once that terminates, run the following command to enter the virtual environment: `vagrant ssh`
