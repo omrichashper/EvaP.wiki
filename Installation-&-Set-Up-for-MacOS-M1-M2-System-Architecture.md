@@ -2,7 +2,7 @@
 
 As EVaP was a project before the release of the new Macs, certain components and instructions regarding installation and set-up of the project don't work/apply for the new Apple Macs with the M1/M2 Chips. This document is formulated as a step-by-step instruction guide that can be followed by potential contributors that want to run the project locally on their newer Macs.
 
-To successfully install and set-up the project locally, we will be utilizing:
+To successfully install and set-up the project locally, you will be utilizing:
 * Docker Desktop App/Docker Compose
 * Vagrant
 * apt
