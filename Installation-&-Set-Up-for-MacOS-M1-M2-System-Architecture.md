@@ -53,7 +53,7 @@ Enter the /opt/evap/ directory:
 Now you need to add an apache configuration file. 
 
 1. Enter the command: `cat > apache.conf`
-2. Paste the contents in the [] to the terminal and enter `Ctrl + D` to save the document.
+2. Paste the contents in the [apache.conf File](files/apache.conf "apache.conf File") to the terminal and enter `Ctrl + D` to save the document.
 3. Confirm the document was saved by entering the command: `less apache.conf`
 
 Now we need to enable the wsgi module for Debian and for Ubuntu. The steps we took have already done so for Ubuntu, so for Debian, enter the following commands:
