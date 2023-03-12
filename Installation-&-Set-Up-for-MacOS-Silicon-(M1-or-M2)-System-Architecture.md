@@ -30,6 +30,8 @@ _Please be sure not to skip any of the following steps._
 
 ### Setting up the Virtual Environment
 
+_All steps from here-on-out must be done in the Virtual Environment_
+
 To install apt, simply run the following commands:
 
 1. `sudo apt update`
