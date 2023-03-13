@@ -2,7 +2,7 @@
 
 As EvaP was a project before the release of the new Macs, certain components and instructions regarding installation and set-up of the project don't work/apply for the new Apple Macs with the M1/M2 Chips. This document is formulated as a step-by-step instruction guide that can be followed by potential contributors that want to run the project locally on their newer Macs.
 
-To successfully install and set-up the project locally, you will be utilizing:
+To successfully install and set up the project locally, you will be utilizing:
 * Docker Desktop App/Docker Compose
 * Vagrant
 * apt
@@ -15,11 +15,11 @@ If you haven't already, please follow the instructions below and run the corresp
 2. Fork the EvaP Repository
 3. Clone your forked EvaP Repository: `git clone --recurse-submodules {your repo link}`
 
-## Installation and Set-Up Instructions
+## Installation and Setup Instructions
 
 _Please be sure not to skip any of the following steps._
 
-### Local Set-Up
+### Local Setup
 
 1. From your terminal in the home directory, run the command: `vagrant plugin install vagrant-docker-compose`
 2. Enter the directory with your project and run the following command, to make sure it downloaded successfully: `vagrant plugin list`
