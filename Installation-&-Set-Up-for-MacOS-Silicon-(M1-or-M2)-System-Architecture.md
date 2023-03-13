@@ -1,6 +1,6 @@
 # Overview
 
-As EVaP was a project before the release of the new Macs, certain components and instructions regarding installation and set-up of the project don't work/apply for the new Apple Macs with the M1/M2 Chips. This document is formulated as a step-by-step instruction guide that can be followed by potential contributors that want to run the project locally on their newer Macs.
+As EvaP was a project before the release of the new Macs, certain components and instructions regarding installation and set-up of the project don't work/apply for the new Apple Macs with the M1/M2 Chips. This document is formulated as a step-by-step instruction guide that can be followed by potential contributors that want to run the project locally on their newer Macs.
 
 To successfully install and set-up the project locally, you will be utilizing:
 * Docker Desktop App/Docker Compose
@@ -12,8 +12,8 @@ To successfully install and set-up the project locally, you will be utilizing:
 If you haven't already, please follow the instructions below and run the corresponding commands:
 
 1. Install Vagrant: `brew install hashicorp/tap/hashicorp-vagrant`
-2. Fork the EVaP Repository
-3. Clone your forked EVaP Repository: `git clone --recurse-submodules {your repo link}`
+2. Fork the EvaP Repository
+3. Clone your forked EvaP Repository: `git clone --recurse-submodules {your repo link}`
 
 ## Installation and Set-Up Instructions
 
@@ -25,7 +25,7 @@ _Please be sure not to skip any of the following steps._
 2. Enter the directory with your project and run the following command, to make sure it downloaded successfully: `vagrant plugin list`
 3. Install the Docker Desktop App with Apple Silicon from the following link: [Docker Desktop App Installation for Macs](https://docs.docker.com/desktop/install/mac-install/)
 4. Now enter the following command to create the Docker container: `vagrant up --provider docker`
-5. Once that is complete, open your Docker app and confirm that a container was created with EVaP in the name. Next, run the command: `vagrant provision`
+5. Once that is complete, open your Docker app and confirm that a container was created with EvaP in the name. Next, run the command: `vagrant provision`
 6. Once that terminates, run the following command to enter the virtual environment: `vagrant ssh`
 
 ### Setting up the Virtual Environment
@@ -68,7 +68,7 @@ Finally, there are a few more things that you need to install in the virtual env
 1. `sudo apt install chromium-browser`
 2. `npm install typescript`
 
-## Running EVaP
+## Running EvaP
 
 Now that you have finished installing and setting up everything that you need, you are ready to run your project.
 
@@ -80,4 +80,4 @@ To log in, use the following credentials:
 1. UN: evap@institution.example.com
 2. PW: evap
 
-After logging in, you should now see the EVaP Home Page!
+After logging in, you should now see the EvaP Home Page!
