@@ -46,7 +46,7 @@ Continue by entering the following commands:
 2. `sudo apt-get update`
 3. `sudo apt-get install python3.7 python3.7-dev apache2-dev`
 
-Enter the /opt/evap/ directory:
+Enter the /opt/evap/ directory and run the proceeding commands:
 
 1. `cd /opt/evap/`
 2. `python3.8 -m venv env`
